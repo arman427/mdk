@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<title>Созвездие — Атлас неба</title>
+<meta name="description" content="Справка о созвездии: схема, карточки звёзд, история названия.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержимому</a>
+<header class="top">
+  <a class="brand" href="index.html" aria-label="Атлас неба, главная">
+    <svg viewBox="0 0 34 22" aria-hidden="true"><polyline class="w" points="2,17 9,5 17,15 25,4 32,16"/><circle class="d" cx="2" cy="17" r="1.8"/><circle class="d" cx="9" cy="5" r="2.2"/><circle class="d" cx="17" cy="15" r="1.6"/><circle class="d" cx="25" cy="4" r="2.4"/><circle class="d" cx="32" cy="16" r="1.5"/></svg>
+    <span>Атлас неба</span>
+  </a>
+  <nav aria-label="Основная">
+    <a href="index.html">Карта</a>
+    <a href="catalog.html" aria-current="page">Каталог</a>
+    <a href="my.html">Мой список <span class="count" data-fav-count hidden></span></a>
+    <a href="about.html">О проекте</a>
+  </nav>
+  <button class="night-toggle" type="button" data-night-toggle aria-pressed="false" title="Красный режим для наблюдений в темноте">
+    <svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+    <span>Красный режим</span>
+  </button>
+</header>
+<noscript><p class="storage-warn">Для работы атласа нужен JavaScript.</p></noscript>
+<main id="main" class="wrap">
+  <p class="crumb"><a href="catalog.html"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Каталог созвездий</a></p>
+  <div id="view"></div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>Учебный проект. Данные округлены и не предназначены для навигации телескопом.</span>
+    <span>Координаты J2000 · Без сервера, данные только в вашем браузере</span>
+  </div>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/constellation.js"></script>
+</body>
+</html>
